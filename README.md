@@ -21,7 +21,8 @@
 6. **Конец**
 
 ### Блок-схема
-<img width="422" height="789" alt="image" src="https://github.com/user-attachments/assets/07960195-f4d7-4542-bf0d-1f4e9a8cb6d2" />
+<img width="702" height="681" alt="image" src="https://github.com/user-attachments/assets/64fe4ae7-01fa-4793-a796-a0d6931699f8" />
+
 
 
 ## 2. Реализация программы
